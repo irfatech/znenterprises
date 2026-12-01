@@ -12,6 +12,11 @@ tags:
   - Safety Standards
   - Branding
   - Fuel Retail
+  - RVI
+  - Signages
+  - Retail
+  - visual identity
+  - Karnataka
 featured: true
 published: true
 slug: petroleum-station-signage-compliance
