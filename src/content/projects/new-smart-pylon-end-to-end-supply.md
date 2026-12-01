@@ -1,6 +1,6 @@
 ---
 title: New Smart Pylon end-to-end supply
-client: HPCL - Retail
+client: HPCL
 location: Across South India
 description: |-
   A newly approved pylon design by the HPCL launched in 2026.
